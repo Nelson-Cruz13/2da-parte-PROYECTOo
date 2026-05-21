@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería</title>
+    <link rel="stylesheet" href="stilo.css">
+</head>
+<body>
+    <!-- Barra de Navegación -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="img/logo.png" alt="Logo de MiSitio">
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <button id="modoBtn"> Modo Oscuro</button>
+    </header>
+
+    <main>
+        <section class="gallery-section">
+            <h2>Nuestra Galería de Productos</h2>
+            <div class="card-gallery">
+                <!-- Producto 1 -->
+                <div class="card">
+                    <img src="img/Smartphone.jpg" alt="Producto 1">
+                    <h3>Smartphone X</h3>
+                    <p>La última tecnología en la palma de tu mano.</p>
+                    <h4>S/2990</h4>
+                    <input type="checkbox" class="producto" value="2999"> Seleccionar
+                </div>
+                <!-- Producto 2 -->
+                <div class="card">   
+                    <img src="img/laptop.jpg" alt="Producto 2">
+                    <h3>Laptop Pro</h3>
+                    <p>Potencia y elegancia para profesionales exigentes.</p>
+                    <h4>S/5499</h4>
+                    <input type="checkbox" class="producto" value="5499"> Seleccionar
+                </div>
+                <!-- Producto 3 -->
+                <div class="card"> 
+                    <img src="img/watch.png" alt="Producto 3">
+                    <h3>Smartwatch Z</h3>
+                    <p>Monitorea tu salud con el mejor diseño.</p>
+                    <h4>S/129</h4>
+                    <input type="checkbox" class="producto" value="129"> Seleccionar
+                </div>
+                <!-- Producto 4 -->
+                <div class="card">
+                    <img src="img/audifono.webp" alt="Producto 4">
+                    <h3>Auriculares Hi-Fi</h3>
+                    <p>Sonido envolvente de alta fidelidad.</p>
+                    <h4>S/80</h4>
+                    <input type="checkbox" class="producto" value="80"> Seleccionar
+                </div>
+                <!-- Producto 5 -->
+                <div class="card">
+                    <img src="img/camaraa.png" alt="Producto 5">
+                    <h3>Cámara 4K</h3>
+                    <p>Captura cada momento con máxima nitidez.</p>
+                    <h4>S/1400</h4>
+                    <input type="checkbox" class="producto" value="1400"> Seleccionar
+                </div>
+                <!-- Producto 6 -->
+                <div class="card">
+                    <img src="img/monitor.png" alt="Producto 6">
+                    <h3>Monitor Asus TUF</h3>
+                    <p>Con audio integrado ideal para gaming y trabajo.</p>
+                    <h4>S/2999</h4>
+                    <input type="checkbox" class="producto" value="2999"> Seleccionar
+                </div>
+
+                 <!-- Producto 7 -->
+                <div class="card">
+                    <img src="img/teclado.jpg" alt="Producto 7">
+                    <h3>Teclado Mecánico</h3>
+                    <p>Experimenta la mejor experiencia de escritura.</p>
+                    <h4>S/199</h4>
+                    <input type="checkbox" class="producto" value="199"> Seleccionar
+                </div>
+
+                 <!-- Producto 8 -->
+                <div class="card">
+                    <img src="img/mouse.jpg" alt="Producto 8">
+                    <h3>Mouse Inalámbrico</h3>
+                    <p>Control preciso y confortable para tu trabajo.</p>
+                    <h4>S/99</h4>
+                    <input type="checkbox" class="producto" value="99"> Seleccionar
+                </div>
+            </div>
+        </section>
+</section>
+<section class="contador-productos">
+    <h2>🛒 Calcular Compra</h2>
+    <button onclick="calcularCompra()" class="btn-primary">
+        Calcular Total
+    </button>
+    <h3 id="resultado">
+        Total: S/0
+    </h3>
+
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Abancay</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
